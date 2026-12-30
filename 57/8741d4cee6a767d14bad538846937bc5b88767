@@ -1,0 +1,19 @@
+context/current-feature.md
+  s_4274f4d2c5761a::t_abccad0bacb85d 19-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "578741d4cee6a767d14bad538846937bc5b88767",
+  "prompts": {},
+  "sessions": {
+    "s_4274f4d2c5761a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aa483331-b0ef-473e-8f5b-cf3e9862bb29",
+        "model": "unknown"
+      },
+      "human_author": "Asahara <jasahara@internetbrands.com>"
+    }
+  }
+}
