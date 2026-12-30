@@ -17,3 +17,5 @@
 ## History
 
 <!-- Keep this Updated.  Earliest to Latest -->
+
+- **2026-12-30** - Initial Next.js and Tailwind CSS setup: created the project with Create Next App, removed the starter boilerplate and default SVGs, and added `CLAUDE.md` and the `context/` docs
